@@ -1,8 +1,10 @@
 # nodepod
-// TODO(user): Add simple overview of use/purpose
+
+Create a NodePort service for every pod in the StatefulSet
 
 ## Description
-// TODO(user): An in-depth paragraph about your project and overview of use
+
+A NodePod instance listens the scale changes of a StatefulSet and creates a NodePort Service for every pod managed by it.
 
 ## Getting Started
 
